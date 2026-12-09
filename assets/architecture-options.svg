@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" width="960" height="450" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Three architecture routes for document creation</title>
+  <desc id="d">Route A integrates with existing document-creation services and is the preliminary preference. Route B reuses existing source code. Route C builds a new capability. All are assessed on municipal value, delivery, maintenance and cost, and architecture and scalability.</desc>
+  <rect width="960" height="450" fill="#FFFFFF"/>
+  <text x="24" y="44" font-size="24" font-weight="700" fill="#10283B">Three routes for document creation</text>
+
+  <text x="24" y="80" font-size="14" fill="#10283B">Four shared criteria:</text>
+  <g font-size="14" font-weight="700" fill="#10283B" text-anchor="middle">
+    <rect x="300" y="64" width="132" height="26" rx="13" fill="#FFFFFF" stroke="#10283B"/><text x="366" y="82">Municipal value</text>
+    <rect x="442" y="64" width="86" height="26" rx="13" fill="#FFFFFF" stroke="#10283B"/><text x="485" y="82">Delivery</text>
+    <rect x="538" y="64" width="160" height="26" rx="13" fill="#FFFFFF" stroke="#10283B"/><text x="618" y="82">Maintenance &amp; cost</text>
+    <rect x="708" y="64" width="228" height="26" rx="13" fill="#FFFFFF" stroke="#10283B"/><text x="822" y="82">Architecture &amp; scalability</text>
+  </g>
+
+  <rect x="24" y="112" width="290" height="276" rx="10" fill="#FFFFFF" stroke="#83CFD2" stroke-width="3"/>
+  <rect x="335" y="112" width="290" height="276" rx="10" fill="#FFFFFF" stroke="#AEC9DA" stroke-width="1.5"/>
+  <rect x="646" y="112" width="290" height="276" rx="10" fill="#FFFFFF" stroke="#AEC9DA" stroke-width="1.5"/>
+  <g fill="#10283B">
+    <path d="M24 122a10 10 0 0 1 10-10h270a10 10 0 0 1 10 10v54h-290z"/>
+    <path d="M335 122a10 10 0 0 1 10-10h270a10 10 0 0 1 10 10v54h-290z"/>
+    <path d="M646 122a10 10 0 0 1 10-10h270a10 10 0 0 1 10 10v54h-290z"/>
+  </g>
+  <g font-size="13" font-weight="700" letter-spacing="1.2" fill="#83CFD2">
+    <text x="42" y="136">ROUTE A · PREFERRED</text><text x="353" y="136">ROUTE B</text><text x="664" y="136">ROUTE C</text>
+  </g>
+  <g font-size="15" font-weight="700" fill="#FFFFFF">
+    <text x="42" y="160">Integrate with existing services</text>
+    <text x="353" y="160">Reuse existing source code</text>
+    <text x="664" y="160">Build a new capability</text>
+  </g>
+
+  <g font-size="14" fill="#10283B">
+    <text x="42" y="202">Connect to the document-creation</text><text x="42" y="219">services municipalities already use.</text>
+    <text x="353" y="202">Reuse suitable code from an</text><text x="353" y="219">existing document-creation product.</text>
+    <text x="664" y="202">Develop a dedicated document-</text><text x="664" y="219">creation capability.</text>
+  </g>
+  <g font-size="13" font-weight="700" letter-spacing="1.1" fill="#10283B">
+    <text x="42" y="252">EXPECTED OPPORTUNITY</text><text x="353" y="252">EXPECTED OPPORTUNITY</text><text x="664" y="252">EXPECTED OPPORTUNITY</text>
+    <text x="42" y="314">TO VALIDATE</text><text x="353" y="314">TO VALIDATE</text><text x="664" y="314">TO VALIDATE</text>
+  </g>
+  <g font-size="14" fill="#10283B">
+    <text x="42" y="271">Use existing services, templates</text><text x="42" y="288">and ways of working.</text>
+    <text x="353" y="271">Build on existing knowledge and</text><text x="353" y="288">possibly usable code.</text>
+    <text x="664" y="271">Design freedom.</text>
+    <text x="42" y="333">Feasibility and cost of new</text><text x="42" y="350">integrations · templates ·</text><text x="42" y="367">workflow · maintenance</text>
+    <text x="353" y="333">Suitability · adaptation ·</text><text x="353" y="350">dependencies · future</text><text x="353" y="367">maintenance</text>
+    <text x="664" y="333">Functionality · development</text><text x="664" y="350">effort · template management ·</text><text x="664" y="367">lifetime cost</text>
+  </g>
+
+  <text x="24" y="420" font-size="14" font-style="italic" fill="#10283B">Route A is a preliminary preference; B and C stay in the comparison. Routes can be combined if the value outweighs the complexity.</text>
+</svg>

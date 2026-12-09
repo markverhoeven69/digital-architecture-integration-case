@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Scope and responsibility boundaries</title>
+  <desc id="d">One connected chain: the municipal application and document creation are in scope, joined by a new integration still to be validated. Recording and distribution connect to municipal follow-up processes and are out of scope but treated as dependencies. Common Ground is the guiding principle.</desc>
+  <defs>
+    <marker id="aN" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#10283B"/></marker>
+  </defs>
+  <rect width="960" height="430" fill="#FFFFFF"/>
+  <text x="24" y="44" font-size="24" font-weight="700" fill="#10283B">One connected chain, clear responsibilities</text>
+  <text x="24" y="68" font-size="14" font-style="italic" fill="#10283B">Conceptual scope of the case. Not a technical specification.</text>
+
+  <line x1="24" y1="98" x2="484" y2="98" stroke="#83CFD2" stroke-width="3"/>
+  <text x="24" y="90" font-size="13" font-weight="700" letter-spacing="1.2" fill="#10283B">IN SCOPE</text>
+  <line x1="524" y1="98" x2="936" y2="98" stroke="#AEC9DA" stroke-width="3" stroke-dasharray="6 4"/>
+  <text x="524" y="90" font-size="13" font-weight="700" letter-spacing="1.2" fill="#10283B">OUT OF SCOPE · DEPENDENCY</text>
+
+  <rect x="24" y="114" width="200" height="120" rx="10" fill="#10283B"/>
+  <text x="44" y="146" font-size="16" font-weight="700" fill="#FFFFFF">Application</text>
+  <text x="44" y="172" font-size="14" fill="#AEC9DA">Case data and</text>
+  <text x="44" y="190" font-size="14" fill="#AEC9DA">document request</text>
+
+  <line x1="226" y1="174" x2="280" y2="174" stroke="#10283B" stroke-width="2" marker-end="url(#aN)"/>
+  <text x="254" y="256" font-size="13" font-weight="700" fill="#10283B" text-anchor="middle">↑ new integration (to validate)</text>
+
+  <rect x="284" y="114" width="200" height="120" rx="10" fill="#10283B"/>
+  <text x="304" y="146" font-size="16" font-weight="700" fill="#FFFFFF">Document creation</text>
+  <text x="304" y="172" font-size="14" fill="#AEC9DA">Merge data and</text>
+  <text x="304" y="190" font-size="14" fill="#AEC9DA">template</text>
+
+  <line x1="486" y1="174" x2="520" y2="174" stroke="#10283B" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#aN)"/>
+
+  <rect x="524" y="114" width="196" height="120" rx="10" fill="#FFFFFF" stroke="#AEC9DA" stroke-width="2"/>
+  <text x="544" y="146" font-size="16" font-weight="700" fill="#10283B">Recording</text>
+  <text x="544" y="172" font-size="14" fill="#10283B">Municipal case file or</text>
+  <text x="544" y="190" font-size="14" fill="#10283B">records system</text>
+  <text x="544" y="218" font-size="13" font-style="italic" fill="#10283B">Municipal follow-up process</text>
+
+  <rect x="740" y="114" width="196" height="120" rx="10" fill="#FFFFFF" stroke="#AEC9DA" stroke-width="2"/>
+  <text x="760" y="146" font-size="16" font-weight="700" fill="#10283B">Distribution</text>
+  <text x="760" y="172" font-size="14" fill="#10283B">Municipal dispatch</text>
+  <text x="760" y="190" font-size="14" fill="#10283B">process</text>
+  <text x="760" y="218" font-size="13" font-style="italic" fill="#10283B">Municipal follow-up process</text>
+
+  <rect x="24" y="276" width="912" height="80" rx="10" fill="#83CFD2" fill-opacity="0.22" stroke="#83CFD2" stroke-width="1.5"/>
+  <text x="44" y="304" font-size="13" font-weight="700" letter-spacing="1.2" fill="#10283B">GUIDING PRINCIPLE · COMMON GROUND</text>
+  <text x="44" y="332" font-size="15" fill="#10283B">Separate responsibilities, and connect to existing municipal services and standards where appropriate.</text>
+
+  <text x="24" y="388" font-size="14" font-style="italic" fill="#10283B">Recording and distribution are dependencies, included in the exploration.</text>
+  <text x="24" y="408" font-size="14" font-style="italic" fill="#10283B">To validate: the new integration, and how the supplier's integration platform would be used and configured.</text>
+</svg>

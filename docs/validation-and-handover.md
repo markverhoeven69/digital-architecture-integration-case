@@ -31,6 +31,23 @@ code, development and the relevant architects.
 > **One document is the starting point. The other two are validated
 > afterwards.**
 
+## From decision to live use: four distinct stages
+
+*Portfolio refinement, added after the presentation.* The presentation moved
+from the workshops to "start with one document". The stages below make explicit
+that a technical proof of concept and a decision gate come **before** any live
+pilot, and that each stage answers a different question.
+
+| Stage | Question it answers | Scope | Exit / gate |
+|---|---|---|---|
+| **1 · Technical proof of concept** | Is the chosen route technically feasible? | One document, test data, the preferred route's integration (for Route A: one document-creation service), no live users | **Decision gate:** route confirmed, adjusted or reconsidered on feasibility, effort and maintainability evidence. No live pilot without passing this gate |
+| **2 · Operational pilot** | Does it work in the real municipal workflow? | One document in one or two municipalities, real staff, agreed fallback to the manual process | Staff can produce the document correctly in their workflow; issues and template differences logged |
+| **3 · Business outcome measurement** | Does it deliver the expected value? | Drafting time and manual corrections against the baseline set before the pilot | Outcomes compared with the baseline; decision to extend to the other two documents and municipalities |
+| **4 · Handover and ownership** | Who runs and maintains it? | Ownership of the integration, templates, support, storage and distribution agreed between supplier and municipalities | Signed-off ownership and support model before scaling |
+
+Technical feasibility (stage 1) is not evidence of operational fit (stage 2),
+and neither is evidence of business value (stage 3).
+
 ## Product Champion involvement and handover
 
 The Product Champion receives a concise brief:

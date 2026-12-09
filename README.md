@@ -112,6 +112,12 @@ usable responsibly. See [responsible AI opportunities](docs/responsible-ai-oppor
 3. **Decide and extend:** confirm or reconsider the route; start with one
    document, then validate the other two.
 
+*Portfolio refinement:* before any live pilot, a **technical proof of concept**
+on one document and a **decision gate** confirm the route. Technical
+feasibility, an operational pilot, business outcome measurement and handover
+and ownership are then treated as four separate stages, each with its own exit
+criteria.
+
 A **Product Champion** is involved early to shape direction, while day-to-day
 analysis stays with the team. **Proposed measures:** drafting time and manual
 corrections, with baselines set later. None were measured. See

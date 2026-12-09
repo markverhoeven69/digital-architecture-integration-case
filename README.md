@@ -165,3 +165,5 @@ the specific municipal process are anonymised. The original presentation is
 not published.
 
 Part of the [portfolio of Mark Verhoeven](https://github.com/markverhoeven69).
+
+[← Previous: 03 AI-first B2B SaaS Product Strategy](https://github.com/markverhoeven69/ai-first-product-strategy-case) · [Portfolio overview](https://github.com/markverhoeven69/markverhoeven69) · [Next: 05 AI Lifestyle Companion →](https://github.com/markverhoeven69/ai-product-strategy)

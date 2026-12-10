@@ -1,5 +1,7 @@
 # Business Architecture & Integration
 
+<img src="assets/cover.png" width="100%" alt="Case 04 cover: Business Architecture & Integration, scalable document creation through reuse and integration. A business need is weighed across integrate, reuse and build routes before a decision gate. Recruitment case, proposal.">
+
 ### Scalable document creation through reuse and integration
 
 **Portfolio case:** 04 of 5
